@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Data Collection Form</title>
+    <!-- Load Tailwind CSS for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Ensuring the page uses a clean, modern font */
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-2xl rounded-xl overflow-hidden">
+        
+        <!-- Header Section -->
+        <header class="bg-indigo-600 p-6 sm:p-8">
+            <h1 class="text-3xl font-bold text-white">Data Collection Portal</h1>
+            <p class="mt-2 text-indigo-100">Please fill out the form below to submit your data. All submissions are automatically stored in our secure database (Google Sheet).</p>
+        </header>
+
+        <!-- Form Embed Container -->
+        <div class="p-4 sm:p-8">
+            <h2 class="text-2xl font-semibold mb-4 text-gray-800 border-b pb-2">User Submission Form</h2>
+            
+            <!-- 
+                ==========================================================
+                *** PASTE YOUR GOOGLE FORM EMBED CODE HERE ***
+                ==========================================================
+            
+                1. Go to your Google Form.
+                2. Click 'Send' -> '< > Embed'.
+                3. Copy the <iframe> code provided by Google.
+                4. Replace this entire HTML comment block with that <iframe> code.
+                
+                Example of what you should paste:
+                <iframe src="YOUR_FORM_URL" width="100%" height="800" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+            -->
+          
+          <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScRQGlp6AvWeAjRSl9-e019Iy5M3nzjVv9Z8j61BQ1P18NEYA/viewform?embedded=true" width="640" height="585" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+            
+            
+            
+            <!-- ========================================================== -->
+
+        </div>
+
+        <footer class="bg-gray-100 p-4 text-center text-sm text-gray-500 border-t">
+            <p>&copy; {new Date().getFullYear()} Simple Data Collector. Powered by Google Forms.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
+
+
